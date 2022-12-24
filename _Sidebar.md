@@ -1,3 +1,5 @@
 - [[Home]]
 - API
-  - [[QuickMenuAPI]]
+  - UI Elements
+    - [[Page]]
+    - [[Category]]
