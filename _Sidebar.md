@@ -9,7 +9,7 @@
     - [[QMUIElement]]
     - [[QMInteractable]]
   - Objects
-    - MultiSelection
+    - [[MultiSelection]]
   - Utils/Misc
     - [[QuickMenuAPI]]
     - [[UIUtils]]
