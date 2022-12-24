@@ -3,3 +3,13 @@
   - UI Elements
     - [[Page]]
     - [[Category]]
+    - [[Button]]
+    - [[ToggleButton]]
+    - [[SliderFloat]]
+    - [[QMUIElement]]
+    - [[QMInteractable]]
+  - Objects
+    - MultiSelection
+  - Utils/Misc
+    - [[QuickMenuAPI]]
+    - [[UIUtils]]
