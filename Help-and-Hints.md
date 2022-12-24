@@ -12,4 +12,3 @@ There's a few less documented features and functionality with BTKUILib, I'll try
  - Using existing tabs
    - BTKUILib allows you to use existing tabs in other mods, so if you have multiple mods that need UI elements you can have them all "create" the same root menu, that root menu will be shared between them all.
 
- - 
