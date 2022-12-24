@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Help and Hints]]
 - API
   - UI Elements
     - [[Page]]
