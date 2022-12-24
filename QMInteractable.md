@@ -1,0 +1,1 @@
+This object is the base class for button and toggles
